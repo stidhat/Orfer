@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'orfer-product' in project 'OrferSwift'
+➜ Explicit dependency on target 'OrferLib' in project 'OrferSwift'
+Target 'OrferLib' in project 'OrferSwift' (no dependencies)

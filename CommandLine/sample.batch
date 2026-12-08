@@ -1,0 +1,8 @@
+> Batch file for ORFER
+> Format: start end [r]
+> r = reverse complement
+
+1 100
+101 200 r
+201 300
+301 400 r

@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'orfer-product' in project 'OrferSwift'
+➜ Explicit dependency on target 'OrferLib' in project 'OrferSwift'
+Target 'orfer-product' in project 'OrferSwift'
+➜ Explicit dependency on target 'OrferLib' in project 'OrferSwift'
+Target 'OrferLib' in project 'OrferSwift' (no dependencies)

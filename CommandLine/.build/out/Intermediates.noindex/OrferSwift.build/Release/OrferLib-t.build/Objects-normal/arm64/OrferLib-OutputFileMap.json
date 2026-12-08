@@ -1,0 +1,51 @@
+{
+  "" : {
+    "const-values" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.swiftconstvalues",
+    "dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.d",
+    "diagnostics" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.dia",
+    "emit-module-dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary-emit-module.dia",
+    "pch" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.swiftdeps"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Analysis/ReverseComplement.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/ReverseComplement.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/ReverseComplement.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/ReverseComplement.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Analysis/SequenceAnalyzer.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceAnalyzer.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceAnalyzer.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceAnalyzer.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Models/Bases.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/Bases.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/Bases.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/Bases.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Models/GenomeModel.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/GenomeModel.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/GenomeModel.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/GenomeModel.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Models/OrferError.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferError.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferError.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferError.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Models/PositionMatrix.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/PositionMatrix.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/PositionMatrix.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/PositionMatrix.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Parsing/BatchProcessor.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/BatchProcessor.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/BatchProcessor.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/BatchProcessor.o"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Parsing/SequenceParser.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceParser.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceParser.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/SequenceParser.o"
+  }
+}

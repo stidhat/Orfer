@@ -1,0 +1,12 @@
+{
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/OrferLib/Analysis/ReverseComplement.swift" : {
+    "abi-baseline-json" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib.abi.json",
+    "const-values" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.swiftconstvalues",
+    "dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.d",
+    "diagnostics" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-primary.dia",
+    "objc-header" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib-Swift.h",
+    "swiftdoc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib.swiftdoc",
+    "swiftmodule" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib.swiftmodule",
+    "swiftsourceinfo" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/OrferLib-t.build/Objects-normal/arm64/OrferLib.swiftsourceinfo"
+  }
+}

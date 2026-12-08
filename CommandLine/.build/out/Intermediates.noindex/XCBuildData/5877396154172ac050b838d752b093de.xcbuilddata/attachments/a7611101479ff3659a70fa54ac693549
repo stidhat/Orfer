@@ -1,0 +1,16 @@
+{
+  "" : {
+    "const-values" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary.swiftconstvalues",
+    "dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary.d",
+    "diagnostics" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary.dia",
+    "emit-module-dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary-emit-module.dia",
+    "pch" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/orfer-primary.swiftdeps"
+  },
+  "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/Sources/orfer/main.swift" : {
+    "index-unit-output-path" : "/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/stidhat/Source/ORFER-From-C/OrferSwift/CommandLine/.build/out/Intermediates.noindex/OrferSwift.build/Release/orfer-p.build/Objects-normal/arm64/main.o"
+  }
+}
